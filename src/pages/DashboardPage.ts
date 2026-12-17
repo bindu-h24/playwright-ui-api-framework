@@ -17,7 +17,6 @@ export class DashboardPage extends BasePage {
         this.productCards = page.locator('.card-body');
         this.toast = new ToastComponent(this.page);
         this.header = new HeaderComponent(page);
-
     }
 
     /**

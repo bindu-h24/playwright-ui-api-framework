@@ -35,6 +35,7 @@ src
 ├── config
 ├── fixtures
 ├── models
+├── hooks
 ├── pages
 ├── testData
 ├── tests
@@ -172,4 +173,4 @@ No production or private credentials are included.
 
 Bindusree Himabindu
 
-Automation Test Engineer
+Senior QA Automation Engineer
